@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Silent Struggle | Mental Health in Indian Academia</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #e74c3c;
+            --bg: #f4f7f6;
+            --text: #333;
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; margin: 0; background: var(--bg); color: var(--text); }
+        header { background: var(--primary); color: white; padding: 4rem 2rem; text-align: center; }
+        nav { background: #fff; padding: 1rem; position: sticky; top: 0; box-shadow: 0 2px 5px rgba(0,0,0,0.1); display: flex; justify-content: center; gap: 20px; }
+        nav a { text-decoration: none; color: var(--primary); font-weight: bold; }
+        .container { max-width: 1000px; margin: 2rem auto; padding: 0 20px; }
+        .card { background: white; padding: 2rem; border-radius: 8px; margin-bottom: 2rem; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        h1, h2 { color: var(--primary); }
+        .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-top: 1rem; }
+        .stat-box { background: #ecf0f1; padding: 1.5rem; border-radius: 8px; text-align: center; border-bottom: 4px solid var(--accent); }
+        .emergency { background: #fdf2f2; border-left: 5px solid var(--accent); padding: 1rem; }
+        footer { text-align: center; padding: 2rem; background: var(--primary); color: white; margin-top: 4rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>The Silent Struggle</h1>
+    <p>Navigating Mental Health in Indian Academia</p>
+</header>
+
+<nav>
+    <a href="#about">The Crisis</a>
+    <a href="#stats">Data</a>
+    <a href="#policy">Policy</a>
+    <a href="#help">Resources</a>
+</nav>
+
+<div class="container">
+    <section id="about" class="card">
+        <h2>Breaking the Silence</h2>
+        <p>In the corridors of India's premier institutions, a silent crisis is brewing. The pressure to publish, the uncertainty of tenure, and the rigid hierarchy of "Guru-Shishya" traditions often leave scholars feeling isolated and burnt out.</p>
+        <blockquote>"Merit should not come at the cost of a life."</blockquote>
+    </section>
+
+    <section id="stats" class="card">
+        <h2>The Reality in Numbers (2026 Projection)</h2>
+        <div class="stats-grid">
+            <div class="stat-box"><strong>80%</strong><br>Scholars reporting chronic anxiety</div>
+            <div class="stat-box"><strong>1:2000</strong><br>Psychiatrist-student ratio in typical unis</div>
+            <div class="stat-box"><strong>65%</strong><br>Fear seeking help due to "career stigma"</div>
+        </div>
+        
+    </section>
+
+    <section id="policy" class="card">
+        <h2>Institutional Change</h2>
+        <ul>
+            <li><strong>UGC Mandate:</strong> Every university must now host a 24/7 Wellness Centre.</li>
+            <li><strong>Peer Support:</strong> Formalized "Buddy Systems" in PhD labs to reduce isolation.</li>
+            <li><strong>Gatekeeper Training:</strong> Mandatory mental health literacy for HODs and Guides.</li>
+        </ul>
+    </section>
+
+    <section id="help" class="card emergency">
+        <h2>🆘 You are not alone.</h2>
+        <p>If you or someone you know is struggling, please reach out:</p>
+        <ul>
+            <li><strong>Tele-MANAS:</strong> 14416 (24/7 Support)</li>
+            <li><strong>Kiran Helpline:</strong> 1800-599-0019</li>
+            <li><strong>Vandrevala Foundation:</strong> 9999-666-555</li>
+        </ul>
+    </section>
+</div>
+
+<footer>
+    <p>&copy; 2026 The Silent Struggle Project | An Advocacy Initiative</p>
+</footer>
+
+</body>
+</html>
